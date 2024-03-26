@@ -5,7 +5,6 @@ To identify novel hits against SARS-CoV-2, McMaster University Performed a high-
 ![image](https://github.com/StructuralGenomicsConsortium/CNP33_SARS-CoV-2_nsP12-RdRp_HTS/assets/108078845/7fca5f9b-0177-42b9-8aa9-ff2092f24e4d)
 
 
-
 ![image](https://github.com/StructuralGenomicsConsortium/CNP33_SARS-CoV-2_nsP12-RdRp_HTS/assets/108078845/d0ee32c3-9137-4a6d-9256-cbc9ad301e10)
 
 ![image](https://github.com/StructuralGenomicsConsortium/CNP33_SARS-CoV-2_nsP12-RdRp_HTS/assets/108078845/fcfc1b05-a5d9-4b4f-9733-8927fd910d39)

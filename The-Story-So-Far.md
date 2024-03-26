@@ -1,5 +1,10 @@
 # HTS to RdRp Hit:
 
+To identify novel hits against SARS-CoV-2, McMaster University Performed a high-throughput screening (HTS) of the university's internal library of 100,000 diverse compounds using picogreen assay. Which further followed at the University of Toronto as follows:
+
+![image](https://github.com/StructuralGenomicsConsortium/CNP33_SARS-CoV-2_nsP12-RdRp_HTS/assets/108078845/48365db3-601a-4ffe-9591-45b2bd978c01)
+
+
 ![image](https://github.com/StructuralGenomicsConsortium/CNP33_SARS-CoV-2_nsP12-RdRp_HTS/assets/108078845/d0ee32c3-9137-4a6d-9256-cbc9ad301e10)
 
 ![image](https://github.com/StructuralGenomicsConsortium/CNP33_SARS-CoV-2_nsP12-RdRp_HTS/assets/108078845/fcfc1b05-a5d9-4b4f-9733-8927fd910d39)
